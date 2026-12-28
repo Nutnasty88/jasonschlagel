@@ -1,18 +1,33 @@
-# Jason Schlagel | Technical portfolio
+# Jason Schlagel | Technical Portfolio
+
+**Independent software development · Linux · Local AI · Defensive security education**
+
 Updated December 27, 2026
 
-Independent Linux, Python, local AI and defensive software development.
+I develop local-first tools and practical learning environments with an emphasis on testable behavior, reliable documentation and reproducible evidence.
 
-## Start here
-- [Professional profile](Professional-Profile.md)
-- [HAT TRICKS](projects/HAT-TRICKS.md)
-- [SPOT GraphQL Security Lab](projects/SPOT-GraphQL-Security-Lab.md)
-- [NUTTZ-OS](projects/NUTTZ-OS.md)
-- [Research tooling](projects/Research-Tooling.md)
-- [Fiverr service descriptions](fiverr/Service-Descriptions.md)
+[GitHub profile](https://github.com/Nutnasty88) · [Professional background](Professional-Profile.md) · [Services](fiverr/Service-Descriptions.md)
 
-Project results are local recorded checkpoints. Review this material before sharing or publishing. The private-review folder is not intended for clients.
+## Featured engineering work
 
-## Download my portfolio
+| Project | What it demonstrates | Evidence |
+| --- | --- | --- |
+| [SPOT GraphQL Security Lab](projects/SPOT-GraphQL-Security-Lab.md) | GraphQL API design, role-based authorization, audit integrity and offline reporting | v0.5.0: 431 tests and 21 subtests passed; successful release CI |
+| [NUTTZ-OS](projects/NUTTZ-OS.md) | Local-first Python services, React UI, SQLite, local-model integration and reliability safeguards | Prior local checkpoint: 478 backend tests passed |
+| [HAT TRICKS](projects/HAT-TRICKS.md) | Modular browser workspace, local evidence organization and offline reports | v0.2.0 local checkpoint: 65 tests passed |
+| [Research tooling](projects/Research-Tooling.md) | Reproducible local development, test environments and technical documentation | Documented local work |
 
-[Professional Portfolio (PDF)](Jason-Schlagel-Technical-Portfolio-v5.pdf)
+## Published repositories
+
+- [SPOT GraphQL Security Lab — Mad Hatter Edition](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab)
+- [NUTTZ-OS](https://github.com/Nutnasty88/NUTTZ-OS)
+
+## Portfolio documents
+
+[Technical Portfolio PDF — v5 archived edition](Jason-Schlagel-Technical-Portfolio-v5.pdf)
+
+The PDF is an earlier portfolio edition; the case studies above reflect newer documented work. Public release records and local checkpoint evidence are identified separately. No third-party vulnerability findings, production assurance, or unverified qualifications are claimed.
+
+## Professional background
+
+[Professional profile](Professional-Profile.md) · [Fiverr service descriptions](fiverr/Service-Descriptions.md)
