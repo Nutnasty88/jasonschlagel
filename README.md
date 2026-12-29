@@ -12,7 +12,7 @@ I develop local-first tools and practical learning environments with an emphasis
 
 | Project | What it demonstrates | Evidence |
 | --- | --- | --- |
-| [SPOT GraphQL Security Lab](projects/SPOT-GraphQL-Security-Lab.md) | GraphQL API security engineering, configurable query resolver budgets, role-based authorization, session lifecycle security, HTTP reception deadlines, audit integrity and offline reporting | [v0.8.0 public release](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/releases/tag/v0.8.0): 538 tests and 69 subtests passed; 112 checksums verified locally; successful release CI |
+| [SPOT GraphQL Security Lab](projects/SPOT-GraphQL-Security-Lab.md) | GraphQL API security engineering, mutation preflight validation, query resolver budgets, correlated security auditing, role-based authorization, session lifecycle and transport security | [v0.9.0 public release](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/releases/tag/v0.9.0): 557 tests and 69 subtests passed; 115 checksums verified locally; successful release CI |
 | [NUTTZ-OS](projects/NUTTZ-OS.md) | Local-first Python services, React UI, SQLite, local-model integration and reliability safeguards | Prior local checkpoint: 478 backend tests passed |
 | [HAT TRICKS](projects/HAT-TRICKS.md) | Modular browser workspace, local evidence organization and offline reports | v0.2.0 local checkpoint: 65 tests passed |
 | [Research tooling](projects/Research-Tooling.md) | Reproducible local development, test environments and technical documentation | Documented local work |

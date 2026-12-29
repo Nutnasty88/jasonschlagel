@@ -1,8 +1,8 @@
 # SPOT GraphQL Security Lab
 
-**v0.8.0 · Mad Hatter Edition · December 29, 2026**
+**v0.9.0 · Mad Hatter Edition · December 29, 2026**
 
-[Public repository](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab) · [Release](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/releases/tag/v0.8.0)
+[Public repository](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab) · [Release](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/releases/tag/v0.9.0)
 
 ## What it does
 
@@ -17,6 +17,9 @@ A localhost-only educational GraphQL API lab with synthetic accounts and records
 - Per-query resolver-call accounting and configurable limits from 1 to 32 calls, with independent budgets and HTTP/CLI enforcement.
 - Absolute HTTP request reception deadlines, monotonic time accounting, configurable socket inactivity timeouts and positive finite timeout validation.
 - Real loopback socket tests and repeated stability validation.
+- Single-root mutation preflight validation before resolver execution.
+- HTTP and persistent SQLite mutation rejection tests, including server restart verification.
+- Privacy-conscious mutation rejection auditing with correlated sanitized client error references.
 - Optional SQLite persistence with database constraints.
 - Privacy-conscious structured audit reporting and offline dashboards.
 - SHA-256 verification of local audit snapshots against a trusted manifest.
@@ -33,6 +36,20 @@ A localhost-only educational GraphQL API lab with synthetic accounts and records
 | v0.6.0 | 476 | 21 |
 | v0.7.0 | 504 | 31 |
 | v0.8.0 | 538 | 69 |
+| v0.9.0 | 557 | 69 |
+
+The v0.9.0 public release records **557 passing automated
+tests and 69 passing subtests in 6.72 seconds**, with 19 additional
+tests compared with v0.8.0. All 115 release manifest entries
+were verified locally. GitHub Actions preparation CI #13 and
+final release CI #14 succeeded. The annotated release tag
+resolves to commit `d3dd94b`.
+
+- [v0.9.0 regression evidence](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/blob/v0.9.0/evidence/v0.9.0-regression-tests.txt)
+- [v0.9.0 SHA-256 manifest](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/blob/v0.9.0/SHA256SUMS.txt)
+- [Preparation CI #13](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/actions/runs/52580647594)
+- [Final release CI #14](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/actions/runs/52580891827)
+- [v0.9.0 release notes](https://github.com/Nutnasty88/SPOT-GraphQL-Security-Lab/releases/tag/v0.9.0)
 
 The v0.8.0 public release records **538 passing tests and
 69 passing subtests in 5.85 seconds**, with 34 additional tests
@@ -63,8 +80,8 @@ The public v0.5.0 regression record reports **431 passing tests and 21 passing s
 
 ## Client value
 
-Demonstrates API development, defensive design, regression and real-socket testing, session lifecycle management, configurable query resolver budgets, safe error handling, local persistence, transport timeout configuration and evidence-based reporting.
+Demonstrates API development, defensive design, regression and real-socket testing, session lifecycle management, configurable query resolver budgets, mutation preflight validation, correlated security auditing, safe error handling, local persistence, transport timeout configuration and evidence-based reporting.
 
 ## Limits
 
-Synthetic data only; no production identity provider, no application-level database encryption, audit records are not tamper-resistant at creation time, and unsigned snapshot manifests require independent trust. Sessions remain in memory, limits are per manager instance, and revocation does not cancel previously authorized in-flight requests. HTTP reception deadlines do not bound GraphQL execution or response writing. Resolver budgets apply to queries, not mutations, and do not bound execution time, CPU usage, memory usage or individual resolver costs. Not intended for production deployment. Passing tests demonstrate covered behavior rather than complete security.
+Synthetic data only; no production identity provider, no application-level database encryption, audit records are not tamper-resistant at creation time, and unsigned snapshot manifests require independent trust. Sessions remain in memory, limits are per manager instance, and revocation does not cancel previously authorized in-flight requests. HTTP reception deadlines do not bound GraphQL execution or response writing. Resolver budgets apply to queries, not mutations, and do not bound execution time, CPU usage, memory usage or individual resolver costs. Mutation preflight validation is a structural single-root-field policy, not a general transaction rollback or execution-time guarantee. Not intended for production deployment. Passing tests demonstrate covered behavior rather than complete security.
